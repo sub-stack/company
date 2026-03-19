@@ -1,0 +1,1250 @@
+<!doctype html>
+<html lang="zh-HK" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2xWin | 幫中小企擺脫黑箱 Agency，透明 Meta 廣告穩陣放大生意</title>
+    <meta
+      name="description"
+      content="唔靠花巧術語，唔靠死約留客。2xWin 提供商業分析、帳戶透明、定額服務費的 Meta 廣告服務，幫中小企老闆找回生意增長的節奏。立即獲取免費 Meta 廣告診斷。"
+    />
+
+    <!-- Google Fonts: Plus Jakarta Sans (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FontAwesome for Social/UI Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Tailwind CSS (via CDN with Custom Config) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                aqua: "#9FECE6",
+                yellow: "#FFFF00",
+                pink: "#FB00AF",
+                black: "#000000",
+                white: "#FCFCF8",
+                gray100: "#F3F1EC",
+                gray300: "#D8D3C9",
+                charcoal: "#1F1F1B",
+                success: "#0FA958",
+              },
+            },
+            fontFamily: {
+              heading: ['"Plus Jakarta Sans"', "sans-serif"],
+              body: ['"Inter"', "sans-serif"],
+            },
+            boxShadow: {
+              solid: "4px 4px 0px 0px rgba(0,0,0,1)",
+              "solid-lg": "8px 8px 0px 0px rgba(0,0,0,1)",
+              "solid-hover": "2px 2px 0px 0px rgba(0,0,0,1)",
+            },
+            animation: {
+              "float-slow": "float 3s ease-in-out infinite",
+              "fade-in-up": "fadeInUp 0.6s ease-out forwards",
+            },
+            keyframes: {
+              float: {
+                "0%, 100%": { transform: "translateY(0)" },
+                "50%": { transform: "translateY(-10px)" },
+              },
+              fadeInUp: {
+                "0%": { opacity: "0", transform: "translateY(20px)" },
+                "100%": { opacity: "1", transform: "translateY(0)" },
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      /* Custom Styles for Base Typography & Micro-interactions */
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #fcfcf8;
+        color: #1f1f1b;
+        overflow-x: hidden;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      .font-heading {
+        font-family: "Plus Jakarta Sans", sans-serif;
+      }
+
+      /* Speech Bubble Motif Utility */
+      .speech-bubble {
+        border-radius: 24px 24px 24px 4px;
+      }
+      .speech-bubble-alt {
+        border-radius: 24px 24px 4px 24px;
+      }
+
+      /* Reveal Animation Class */
+      .reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.6s ease-out;
+      }
+      .reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* FAQ Accordion Transitions */
+      .faq-answer {
+        display: none;
+      }
+
+      /* Hide Scrollbar for Slider */
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+
+    <!-- JSON-LD Schema (Organization & FAQ for AEO/SEO) -->
+    <script type="application/ld+json">
+      [
+        {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "2xWin",
+          "url": "https://www.2xwin.com",
+          "logo": "https://www.2xwin.com/logo.png",
+          "description": "2xWin 是一間透明的 Meta 廣告代理商，專注幫中小企擺脫黑箱操作，用商業分析與透明數據穩陣放大生意。",
+          "sameAs": [
+            "https://www.facebook.com/2xwin",
+            "https://www.linkedin.com/company/2xwin"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+852-0000-0000",
+            "contactType": "customer service"
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "之前試過俾 Agency 燒錢，點樣信你哋？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "我哋唔會用術語令你更亂。我哋會直接同你講清楚帳戶發生緊咩事、問題可能喺邊，同下一步應該點行。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "你哋會唔會保證包單？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "唔會。真正負責任嘅做法，係先睇清楚產品、網站、流程同數據，再判斷值唔值得加碼。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "係咪要簽死約？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "唔使。我哋按月合作，靠成績同信任決定合作值唔值得繼續。"
+              }
+            }
+          ]
+        }
+      ]
+    </script>
+  </head>
+  <body class="antialiased selection:bg-brand-pink selection:text-brand-white">
+    <!-- Navigation -->
+    <header
+      class="fixed w-full top-0 z-50 bg-brand-white/95 backdrop-blur-sm border-b-2 border-brand-black transition-all duration-300"
+    >
+      <div
+        class="max-w-[1200px] mx-auto px-6 h-20 flex items-center justify-between"
+      >
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-2 group">
+          <div
+            class="bg-brand-aqua border-2 border-brand-black speech-bubble px-3 py-1 flex items-center justify-center group-hover:-translate-y-1 transition-transform"
+          >
+            <span
+              class="font-heading font-extrabold text-brand-pink text-2xl tracking-tight"
+              >2x<span class="text-brand-black">Win</span></span
+            >
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-8 font-medium">
+          <a href="#pain-points" class="hover:text-brand-pink transition-colors"
+            >我們的不同</a
+          >
+          <a href="#advantages" class="hover:text-brand-pink transition-colors"
+            >服務優勢</a
+          >
+          <a href="#cases" class="hover:text-brand-pink transition-colors"
+            >真實案例</a
+          >
+          <a href="#faq" class="hover:text-brand-pink transition-colors"
+            >常見問題</a
+          >
+
+          <!-- Social Connectivity -->
+          <div class="flex gap-4 border-l-2 border-brand-gray300 pl-8">
+            <a
+              href="#"
+              class="text-brand-charcoal hover:text-brand-pink transition-colors"
+              ><i class="fab fa-linkedin text-xl"></i
+            ></a>
+            <a
+              href="#"
+              class="text-brand-charcoal hover:text-brand-pink transition-colors"
+              ><i class="fab fa-facebook text-xl"></i
+            ></a>
+          </div>
+
+          <a
+            href="#contact"
+            class="bg-brand-pink text-brand-white px-5 py-2.5 rounded-full border-2 border-brand-black shadow-solid hover:shadow-solid-hover hover:translate-y-[2px] hover:translate-x-[2px] font-heading font-bold transition-all"
+          >
+            免費診斷
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          id="mobile-menu-btn"
+          class="md:hidden text-brand-black text-2xl p-2"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Menu (Hidden by default) -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-brand-white border-b-2 border-brand-black absolute w-full left-0 top-20 flex-col py-4 px-6 gap-4 font-heading font-bold"
+      >
+        <a
+          href="#pain-points"
+          class="mobile-link block py-2 border-b border-brand-gray100"
+          >我們的不同</a
+        >
+        <a
+          href="#advantages"
+          class="mobile-link block py-2 border-b border-brand-gray100"
+          >服務優勢</a
+        >
+        <a
+          href="#cases"
+          class="mobile-link block py-2 border-b border-brand-gray100"
+          >真實案例</a
+        >
+        <a
+          href="#faq"
+          class="mobile-link block py-2 border-b border-brand-gray100"
+          >常見問題</a
+        >
+        <a
+          href="#contact"
+          class="mobile-link block py-3 mt-2 text-center bg-brand-pink text-brand-white rounded-xl border-2 border-brand-black"
+          >獲取免費廣告診斷</a
+        >
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-20">
+      <!-- HERO SECTION -->
+      <section
+        class="relative bg-brand-aqua pt-16 md:pt-28 pb-20 md:pb-32 px-6 border-b-2 border-brand-black overflow-hidden"
+      >
+        <!-- Decorative Background Element -->
+        <div
+          class="absolute top-10 right-[-10%] w-64 h-64 bg-brand-yellow rounded-full blur-3xl opacity-50 z-0"
+        ></div>
+
+        <div
+          class="max-w-[1200px] mx-auto relative z-10 grid md:grid-cols-12 gap-12 items-center"
+        >
+          <div class="md:col-span-8 animate-fade-in-up">
+            <div
+              class="inline-block bg-brand-yellow border-2 border-brand-black px-4 py-1.5 rounded-full font-bold text-sm mb-6 shadow-solid"
+            >
+              <i class="fas fa-shield-check mr-2"></i> Meta 官方認證 + Meta
+              合作夥伴團隊
+            </div>
+
+            <h1
+              class="text-[34px] md:text-[48px] leading-[1.2] font-extrabold text-brand-black mb-6"
+            >
+              幫中小企擺脫黑箱 Agency，<br class="hidden md:block" />
+              用透明 Meta 廣告穩陣<span
+                class="text-brand-pink inline-block relative"
+                >放大生意
+                <svg
+                  class="absolute w-full h-3 -bottom-1 left-0 text-brand-pink"
+                  viewBox="0 0 100 20"
+                  preserveAspectRatio="none"
+                >
+                  <path
+                    d="M0 10 Q 50 20 100 10"
+                    stroke="currentColor"
+                    stroke-width="4"
+                    fill="transparent"
+                  />
+                </svg>
+              </span>
+            </h1>
+
+            <p
+              class="text-lg md:text-xl text-brand-charcoal mb-8 max-w-[640px] font-medium leading-[1.6]"
+            >
+              唔靠花巧術語，唔靠死約留客。
+              由商業分析、帳戶透明，到投放節奏，都會同你講人話、講真話。
+            </p>
+
+            <!-- Trust Pillars -->
+            <div
+              class="flex flex-wrap gap-x-4 gap-y-2 mb-10 text-sm md:text-base font-bold text-brand-charcoal"
+            >
+              <span class="flex items-center gap-2"
+                ><i class="fas fa-check-circle text-brand-success"></i>
+                不綁約，月月清</span
+              >
+              <span class="flex items-center gap-2"
+                ><i class="fas fa-check-circle text-brand-success"></i>
+                定額服務費</span
+              >
+              <span class="flex items-center gap-2"
+                ><i class="fas fa-check-circle text-brand-success"></i>
+                廣告帳戶透明</span
+              >
+            </div>
+
+            <a
+              href="#contact"
+              class="inline-flex items-center gap-3 bg-brand-pink text-brand-white px-8 py-4 rounded-full border-2 border-brand-black shadow-solid hover:shadow-solid-hover hover:translate-y-[2px] hover:translate-x-[2px] font-heading font-bold text-lg transition-all group"
+            >
+              免費獲取 Meta 廣告診斷
+              <i
+                class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"
+              ></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- PAIN POINTS SECTION -->
+      <section
+        id="pain-points"
+        class="py-16 md:py-28 bg-brand-gray100 px-6 border-b-2 border-brand-black"
+      >
+        <div class="max-w-[1200px] mx-auto reveal">
+          <div class="max-w-[760px]">
+            <h2
+              class="text-[28px] md:text-[36px] font-bold text-brand-black mb-6 leading-[1.3]"
+            >
+              你要嘅唔係再聽術語，<br />而係有人直接講清楚問題喺邊
+            </h2>
+
+            <!-- AEO Direct Answer Block -->
+            <div
+              class="bg-brand-white border-l-4 border-brand-pink p-5 mb-10 shadow-sm rounded-r-lg"
+            >
+              <p class="text-brand-charcoal text-base leading-[1.6]">
+                <strong>【AEO 重點摘要】</strong>好多中小企老闆在尋找 Meta
+                廣告代理商時，經常遇到預算去向不明、充滿難懂術語且數據不透明的黑箱操作。這不僅浪費金錢，更消耗時間與信心。2xWin
+                致力於打破常規，用最直接的商業語言，幫你準確找出廣告不出單的核心漏洞。
+              </p>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6 md:gap-8 mt-12">
+            <div
+              class="bg-brand-white border-2 border-brand-black p-8 speech-bubble shadow-solid relative"
+            >
+              <h3 class="font-heading font-bold text-xl mb-4 text-brand-black">
+                好多老細之前都試過...
+              </h3>
+              <ul class="space-y-4">
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-fire-alt text-brand-pink mt-1"></i>
+                  <span class="text-brand-charcoal"
+                    >燒咗 budget，但唔知錢去咗邊</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-comment-slash text-brand-pink mt-1"></i>
+                  <span class="text-brand-charcoal"
+                    >聽咗好多術語，但冇人講人話</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-eye-slash text-brand-pink mt-1"></i>
+                  <span class="text-brand-charcoal"
+                    >問數據、問設定，對方答得閃閃縮縮</span
+                  >
+                </li>
+                <li class="flex items-start gap-3">
+                  <i class="fas fa-level-down-alt text-brand-pink mt-1"></i>
+                  <span class="text-brand-charcoal"
+                    >最後蝕錢之餘，仲蝕埋時間同信心</span
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="flex flex-col justify-center p-6 md:p-8">
+              <p class="text-xl font-medium text-brand-charcoal leading-[1.6]">
+                我哋明白你受夠咗呢啲。<br /><br />
+                所以比起講到天花龍鳳，我哋更重視幫你<span
+                  class="bg-brand-yellow px-1 font-bold"
+                  >睇清楚問題出喺邊</span
+                >。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ADVANTAGES SECTION -->
+      <section
+        id="advantages"
+        class="py-16 md:py-28 bg-brand-white px-6 border-b-2 border-brand-black"
+      >
+        <div class="max-w-[1200px] mx-auto reveal">
+          <div class="max-w-[760px] mb-16">
+            <h2
+              class="text-[28px] md:text-[36px] font-bold text-brand-black mb-6 leading-[1.3]"
+            >
+              我哋做嘅，唔止係代你落廣告
+            </h2>
+
+            <!-- AEO Direct Answer Block -->
+            <div
+              class="bg-brand-gray100 border-l-4 border-brand-pink p-5 shadow-sm rounded-r-lg"
+            >
+              <p class="text-brand-charcoal text-base leading-[1.6]">
+                <strong>【服務模式核心】</strong>作為 Meta
+                官方認證合作夥伴，2xWin
+                提供全透明的廣告帳戶管理與商業思維顧問服務。我們拒絕綁死約與隱藏收費，採用定額服務費模式。從產品、網站流程到廣告設定，全面為你的生意把關，確保預算精準轉化。
+              </p>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-8">
+            <!-- Advantage 1 -->
+            <article
+              class="bg-brand-gray100 border-2 border-brand-black p-8 rounded-xl shadow-solid hover:-translate-y-1 transition-transform"
+            >
+              <div
+                class="w-12 h-12 bg-brand-yellow border-2 border-brand-black rounded-full flex items-center justify-center mb-6"
+              >
+                <i class="fas fa-brain text-xl text-brand-black"></i>
+              </div>
+              <h3 class="text-[22px] font-bold mb-3 text-brand-black">
+                商業思維先行
+              </h3>
+              <p class="text-brand-charcoal leading-[1.6]">
+                唔只睇廣告數字，產品、網站、內容同跟進流程都會一齊睇。確保流量入到嚟，真係有人接得住。
+              </p>
+            </article>
+
+            <!-- Advantage 2 -->
+            <article
+              class="bg-brand-aqua border-2 border-brand-black p-8 rounded-xl shadow-solid hover:-translate-y-1 transition-transform"
+            >
+              <div
+                class="w-12 h-12 bg-brand-white border-2 border-brand-black rounded-full flex items-center justify-center mb-6"
+              >
+                <i class="fas fa-search-dollar text-xl text-brand-black"></i>
+              </div>
+              <h3 class="text-[22px] font-bold mb-3 text-brand-black">
+                廣告帳戶全透明
+              </h3>
+              <p class="text-brand-charcoal leading-[1.6]">
+                設定、數據、方向，全部講清楚。你絕對擁有帳戶權限，你應該知道自己盤生意發生緊咩事。
+              </p>
+            </article>
+
+            <!-- Advantage 3 -->
+            <article
+              class="bg-brand-white border-2 border-brand-black p-8 rounded-xl shadow-solid hover:-translate-y-1 transition-transform"
+            >
+              <div
+                class="w-12 h-12 bg-brand-pink border-2 border-brand-black rounded-full flex items-center justify-center mb-6"
+              >
+                <i class="fas fa-handshake-slash text-xl text-brand-white"></i>
+              </div>
+              <h3 class="text-[22px] font-bold mb-3 text-brand-black">
+                不綁約，月月清
+              </h3>
+              <p class="text-brand-charcoal leading-[1.6]">
+                靠成績留客，唔靠死約綁客。合作建立喺互信同實質回報之上，主動權交返俾老闆。
+              </p>
+            </article>
+
+            <!-- Advantage 4 -->
+            <article
+              class="bg-brand-gray100 border-2 border-brand-black p-8 rounded-xl shadow-solid hover:-translate-y-1 transition-transform"
+            >
+              <div
+                class="w-12 h-12 bg-brand-yellow border-2 border-brand-black rounded-full flex items-center justify-center mb-6"
+              >
+                <i
+                  class="fas fa-file-invoice-dollar text-xl text-brand-black"
+                ></i>
+              </div>
+              <h3 class="text-[22px] font-bold mb-3 text-brand-black">
+                定額服務費
+              </h3>
+              <p class="text-brand-charcoal leading-[1.6]">
+                唔抽廣告費%，唔玩隱藏收費。計數更清楚，唔會因為想賺多啲佣金而叫你盲目加大
+                budget。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- COLLABORATION FIT SECTION -->
+      <section
+        class="py-16 md:py-28 bg-brand-charcoal text-brand-white px-6 border-b-2 border-brand-black relative overflow-hidden"
+      >
+        <div
+          class="absolute top-0 right-0 w-64 h-64 bg-brand-pink opacity-20 blur-[100px] rounded-full"
+        ></div>
+
+        <div class="max-w-[1200px] mx-auto reveal relative z-10">
+          <div class="grid md:grid-cols-12 gap-12 items-center">
+            <div class="md:col-span-6">
+              <h2
+                class="text-[28px] md:text-[36px] font-bold mb-6 leading-[1.3] text-brand-aqua"
+              >
+                點樣的合作，<br />通常會做得更順
+              </h2>
+
+              <!-- AEO Direct Answer Block (Dark Theme adjusted) -->
+              <p
+                class="text-brand-gray300 text-base leading-[1.6] mb-8 border-l-4 border-brand-aqua pl-4"
+              >
+                <strong>【合作條件評估】</strong
+                >盲目投放廣告無法帶來長遠收益。在啟動 Meta
+                廣告前，我們會先評估你的產品是否具備市場基礎，以及網站與流程是否準備好承接流量。建立正確的投放節奏與合作基礎，是穩定放大生意的唯一法則。
+              </p>
+
+              <p class="text-lg mb-8 font-medium">
+                為咗令合作更有成效，我哋傾合作前會先了解：
+              </p>
+
+              <ul class="space-y-5">
+                <li
+                  class="flex items-start gap-4 bg-brand-white/5 p-4 rounded-lg border border-brand-white/10"
+                >
+                  <div
+                    class="bg-brand-success text-brand-white rounded-full w-6 h-6 flex items-center justify-center shrink-0 mt-0.5"
+                  >
+                    <i class="fas fa-check text-xs"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-lg mb-1">基本市場基礎</h4>
+                    <p class="text-brand-gray300 text-sm">
+                      你現時嘅產品或服務，係咪已經有人買過、證明咗有需求？
+                    </p>
+                  </div>
+                </li>
+                <li
+                  class="flex items-start gap-4 bg-brand-white/5 p-4 rounded-lg border border-brand-white/10"
+                >
+                  <div
+                    class="bg-brand-success text-brand-white rounded-full w-6 h-6 flex items-center justify-center shrink-0 mt-0.5"
+                  >
+                    <i class="fas fa-check text-xs"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-lg mb-1">流量承接能力</h4>
+                    <p class="text-brand-gray300 text-sm">
+                      Website / Page / 跟進流程，係咪已經準備好，唔會令客流失？
+                    </p>
+                  </div>
+                </li>
+                <li
+                  class="flex items-start gap-4 bg-brand-white/5 p-4 rounded-lg border border-brand-white/10"
+                >
+                  <div
+                    class="bg-brand-success text-brand-white rounded-full w-6 h-6 flex items-center justify-center shrink-0 mt-0.5"
+                  >
+                    <i class="fas fa-check text-xs"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-lg mb-1">業務增長目標</h4>
+                    <p class="text-brand-gray300 text-sm">
+                      你想要嘅，係短期試水溫，定係準備穩定地放大生意規模？
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="md:col-span-5 md:col-start-8">
+              <div
+                class="bg-brand-yellow border-2 border-brand-black p-8 rounded-xl shadow-solid text-brand-black rotate-1 hover:rotate-0 transition-transform"
+              >
+                <i
+                  class="fas fa-quote-left text-4xl text-brand-black/20 mb-4"
+                ></i>
+                <p class="text-xl font-bold leading-[1.6] mb-6">
+                  我哋比較相信長期有效嘅做法，所以比起講到天花龍鳳，我哋更重視你盤生意係咪真係準備好向前行。
+                </p>
+                <p
+                  class="font-medium bg-brand-white inline-block px-3 py-1 border-2 border-brand-black rounded-md text-sm"
+                >
+                  啱嘅節奏 > 盲目開廣告
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIALS SECTION (With Auto-Slider & Arrows) -->
+      <section
+        id="cases"
+        class="py-16 md:py-28 bg-brand-gray100 px-6 border-b-2 border-brand-black"
+      >
+        <div class="max-w-[1200px] mx-auto reveal">
+          <div class="text-center max-w-[760px] mx-auto mb-16">
+            <h2
+              class="text-[28px] md:text-[36px] font-bold text-brand-black mb-6 leading-[1.3]"
+            >
+              真實回饋，比說話更有說服力
+            </h2>
+
+            <!-- AEO Direct Answer Block -->
+            <div
+              class="bg-brand-white border-l-4 border-brand-pink p-5 text-left shadow-sm rounded-r-lg inline-block"
+            >
+              <p class="text-brand-charcoal text-base leading-[1.6]">
+                <strong>【客戶真實成效】</strong>中小企透過 2xWin 的透明 Meta
+                廣告策略，成功擺脫無效流量。我們透過商業分析與流程優化，讓原本無人問津的品牌重新獲得高質量查詢與互動，實現真正的生意轉化。
+              </p>
+            </div>
+          </div>
+
+          <!-- Auto Slideshow Container -->
+          <div class="max-w-[800px] mx-auto relative mt-10">
+            <!-- Badge (Floats outside the hidden overflow) -->
+            <div
+              class="absolute -top-6 -left-4 bg-brand-pink text-brand-white px-4 py-1.5 rounded-full border-2 border-brand-black font-bold text-sm transform -rotate-2 z-30 shadow-sm"
+            >
+              客戶案例
+            </div>
+
+            <!-- Outer Frame -->
+            <div
+              class="bg-brand-white border-2 border-brand-black rounded-2xl shadow-solid-lg relative z-10 group"
+            >
+              <!-- Navigation Arrows -->
+              <button
+                class="slider-prev absolute -left-4 md:-left-6 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-brand-yellow border-2 border-brand-black rounded-full flex items-center justify-center z-20 shadow-solid hover:bg-brand-pink hover:text-brand-white hover:-translate-y-[calc(50%+2px)] hover:-translate-x-[2px] hover:shadow-solid-hover transition-all focus:outline-none"
+              >
+                <i class="fas fa-chevron-left text-lg md:text-xl"></i>
+              </button>
+              <button
+                class="slider-next absolute -right-4 md:-right-6 top-1/2 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-brand-yellow border-2 border-brand-black rounded-full flex items-center justify-center z-20 shadow-solid hover:bg-brand-pink hover:text-brand-white hover:-translate-y-[calc(50%+2px)] hover:translate-x-[2px] hover:shadow-solid-hover transition-all focus:outline-none"
+              >
+                <i class="fas fa-chevron-right text-lg md:text-xl"></i>
+              </button>
+
+              <!-- Inner Scroll Area -->
+              <div
+                id="case-slider"
+                class="flex overflow-hidden hide-scrollbar rounded-xl relative z-10"
+              >
+                <!-- Slide 1: 玄學占卜品牌 -->
+                <article
+                  class="slide-item w-full flex-shrink-0 p-8 md:p-12 relative"
+                >
+                  <div
+                    class="flex items-center gap-4 mb-8 border-b-2 border-brand-gray100 pb-6"
+                  >
+                    <div
+                      class="w-16 h-16 bg-brand-aqua border-2 border-brand-black rounded-full flex items-center justify-center shrink-0"
+                    >
+                      <i class="fas fa-moon text-2xl text-brand-black"></i>
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-xl text-brand-black">
+                        玄學占卜品牌
+                      </h3>
+                      <p class="text-sm text-brand-charcoal/70">
+                        服務業 / 預約諮詢
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div
+                      class="bg-brand-gray100 p-5 rounded-lg border border-brand-gray300"
+                    >
+                      <p
+                        class="text-xs font-bold text-brand-charcoal/50 mb-2 uppercase tracking-wider"
+                      >
+                        Before 接手前
+                      </p>
+                      <p class="text-brand-charcoal font-medium">
+                        之前自己一路落廣告，但幾乎冇人查詢，成個 Page 好靜。
+                      </p>
+                    </div>
+                    <div
+                      class="bg-brand-aqua/30 p-5 rounded-lg border border-brand-aqua"
+                    >
+                      <p
+                        class="text-xs font-bold text-brand-success mb-2 uppercase tracking-wider"
+                      >
+                        After 接手後
+                      </p>
+                      <p class="text-brand-charcoal font-medium">
+                        接手之後，開始見到 follow、互動同整體 Page 氣息返嚟。
+                      </p>
+                    </div>
+                  </div>
+
+                  <div
+                    class="bg-brand-yellow p-6 speech-bubble-alt border-2 border-brand-black relative mt-4"
+                  >
+                    <i
+                      class="fas fa-quote-left absolute -top-3 -left-3 text-2xl text-brand-pink bg-brand-white rounded-full p-1 border-2 border-brand-black"
+                    ></i>
+                    <p
+                      class="text-lg font-bold text-brand-black leading-[1.6] pl-4"
+                    >
+                      「之前自己點落廣告，一個人問都冇。今次 feel
+                      到終於無再倒錢落海。」
+                    </p>
+                  </div>
+                </article>
+
+                <!-- Slide 2: 零售 / 網店品牌 -->
+                <article
+                  class="slide-item w-full flex-shrink-0 p-8 md:p-12 relative"
+                >
+                  <div
+                    class="flex items-center gap-4 mb-8 border-b-2 border-brand-gray100 pb-6"
+                  >
+                    <div
+                      class="w-16 h-16 bg-brand-pink border-2 border-brand-black rounded-full flex items-center justify-center shrink-0"
+                    >
+                      <i
+                        class="fas fa-shopping-bag text-2xl text-brand-white"
+                      ></i>
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-xl text-brand-black">
+                        零售 / 網店品牌
+                      </h3>
+                      <p class="text-sm text-brand-charcoal/70">
+                        電商零售 / 產品銷售
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div
+                      class="bg-brand-gray100 p-5 rounded-lg border border-brand-gray300"
+                    >
+                      <p
+                        class="text-xs font-bold text-brand-charcoal/50 mb-2 uppercase tracking-wider"
+                      >
+                        Before 接手前
+                      </p>
+                      <p class="text-brand-charcoal font-medium">
+                        之前有投放，但方向唔清，數據同成效對唔上。
+                      </p>
+                    </div>
+                    <div
+                      class="bg-brand-aqua/30 p-5 rounded-lg border border-brand-aqua"
+                    >
+                      <p
+                        class="text-xs font-bold text-brand-success mb-2 uppercase tracking-wider"
+                      >
+                        After 接手後
+                      </p>
+                      <p class="text-brand-charcoal font-medium">
+                        重新整理投放策略同承接流程後，廣告運作變得更清楚，調整亦更有方向。
+                      </p>
+                    </div>
+                  </div>
+
+                  <div
+                    class="bg-brand-yellow p-6 speech-bubble-alt border-2 border-brand-black relative mt-4"
+                  >
+                    <i
+                      class="fas fa-quote-left absolute -top-3 -left-3 text-2xl text-brand-pink bg-brand-white rounded-full p-1 border-2 border-brand-black"
+                    ></i>
+                    <p
+                      class="text-lg font-bold text-brand-black leading-[1.6] pl-4"
+                    >
+                      「由『唔知錢去咗邊』，變成『知道下一步點優化』。」
+                    </p>
+                  </div>
+                </article>
+
+                <!-- Slide 3: 教育 / 美容類生意 -->
+                <article
+                  class="slide-item w-full flex-shrink-0 p-8 md:p-12 relative"
+                >
+                  <div
+                    class="flex items-center gap-4 mb-8 border-b-2 border-brand-gray100 pb-6"
+                  >
+                    <div
+                      class="w-16 h-16 bg-brand-yellow border-2 border-brand-black rounded-full flex items-center justify-center shrink-0"
+                    >
+                      <i
+                        class="fas fa-chalkboard-teacher text-2xl text-brand-black"
+                      ></i>
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-xl text-brand-black">
+                        教育 / 美容類生意
+                      </h3>
+                      <p class="text-sm text-brand-charcoal/70">
+                        專業服務 / 本地商戶
+                      </p>
+                    </div>
+                  </div>
+
+                  <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div
+                      class="bg-brand-gray100 p-5 rounded-lg border border-brand-gray300"
+                    >
+                      <p
+                        class="text-xs font-bold text-brand-charcoal/50 mb-2 uppercase tracking-wider"
+                      >
+                        Before 接手前
+                      </p>
+                      <p class="text-brand-charcoal font-medium">
+                        本身有產品、有服務，但廣告一直無系統。
+                      </p>
+                    </div>
+                    <div
+                      class="bg-brand-aqua/30 p-5 rounded-lg border border-brand-aqua"
+                    >
+                      <p
+                        class="text-xs font-bold text-brand-success mb-2 uppercase tracking-wider"
+                      >
+                        After 接手後
+                      </p>
+                      <p class="text-brand-charcoal font-medium">
+                        理順設定、受眾同內容節奏之後，整體投放穩定咗，生意方向亦更清晰。
+                      </p>
+                    </div>
+                  </div>
+
+                  <div
+                    class="bg-brand-yellow p-6 speech-bubble-alt border-2 border-brand-black relative mt-4"
+                  >
+                    <i
+                      class="fas fa-quote-left absolute -top-3 -left-3 text-2xl text-brand-pink bg-brand-white rounded-full p-1 border-2 border-brand-black"
+                    ></i>
+                    <p
+                      class="text-lg font-bold text-brand-black leading-[1.6] pl-4"
+                    >
+                      「唔再只係盲目燒 budget，而係開始知道每一步為咩做。」
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Slider Navigation Dots -->
+            <div class="flex justify-center items-center gap-2 mt-8">
+              <button
+                class="slider-dot w-8 h-3 rounded-full bg-brand-black transition-all duration-300 focus:outline-none"
+              ></button>
+              <button
+                class="slider-dot w-3 h-3 rounded-full bg-brand-gray300 hover:bg-brand-charcoal transition-all duration-300 focus:outline-none"
+              ></button>
+              <button
+                class="slider-dot w-3 h-3 rounded-full bg-brand-gray300 hover:bg-brand-charcoal transition-all duration-300 focus:outline-none"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ SECTION -->
+      <section
+        id="faq"
+        class="py-16 md:py-28 bg-brand-white px-6 border-b-2 border-brand-black"
+      >
+        <div class="max-w-[800px] mx-auto reveal">
+          <h2
+            class="text-[28px] md:text-[36px] font-bold text-brand-black mb-6 leading-[1.3] text-center"
+          >
+            坦白講，解除你嘅疑慮
+          </h2>
+
+          <!-- AEO Direct Answer Block -->
+          <div
+            class="bg-brand-gray100 border-l-4 border-brand-pink p-5 mb-12 shadow-sm rounded-r-lg"
+          >
+            <p class="text-brand-charcoal text-base leading-[1.6]">
+              <strong>【常見問題解答】</strong
+              >我們深知中小企在選擇代理時的疑慮。針對黑箱操作、成效保證及合約綁定等問題，2xWin
+              堅持按月合作、不綁死約，以實質成績與完全透明的帳戶數據，建立互信的合作關係。
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <!-- FAQ Item 1 -->
+            <div
+              class="faq-item border-2 border-brand-black rounded-xl overflow-hidden bg-brand-white transition-all hover:border-brand-pink"
+            >
+              <button
+                class="faq-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none"
+              >
+                <h3 class="font-bold text-lg text-brand-black pr-4">
+                  之前試過俾 Agency 燒錢，點樣信你哋？
+                </h3>
+                <i
+                  class="fas fa-plus text-brand-pink transition-transform duration-300"
+                ></i>
+              </button>
+              <div
+                class="faq-answer px-6 pb-6 pt-2 text-brand-charcoal leading-[1.6]"
+              >
+                我哋唔會用術語令你更亂。我哋會直接同你講清楚帳戶發生緊咩事、問題可能喺邊，同下一步應該點行。帳戶資料你隨時睇得到，完全透明。
+              </div>
+            </div>
+
+            <!-- FAQ Item 2 -->
+            <div
+              class="faq-item border-2 border-brand-black rounded-xl overflow-hidden bg-brand-white transition-all hover:border-brand-pink"
+            >
+              <button
+                class="faq-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none"
+              >
+                <h3 class="font-bold text-lg text-brand-black pr-4">
+                  你哋會唔會保證包單 (保證 ROAS / 銷量)？
+                </h3>
+                <i
+                  class="fas fa-plus text-brand-pink transition-transform duration-300"
+                ></i>
+              </button>
+              <div
+                class="faq-answer px-6 pb-6 pt-2 text-brand-charcoal leading-[1.6]"
+              >
+                唔會。真正負責任嘅做法，係先睇清楚產品、網站、流程同數據，再判斷值唔值得加碼。聲稱「包單」往往伴隨隱藏條款或虛假流量，我哋選擇講真話。
+              </div>
+            </div>
+
+            <!-- FAQ Item 3 -->
+            <div
+              class="faq-item border-2 border-brand-black rounded-xl overflow-hidden bg-brand-white transition-all hover:border-brand-pink"
+            >
+              <button
+                class="faq-toggle w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none"
+              >
+                <h3 class="font-bold text-lg text-brand-black pr-4">
+                  係咪要簽死約？
+                </h3>
+                <i
+                  class="fas fa-plus text-brand-pink transition-transform duration-300"
+                ></i>
+              </button>
+              <div
+                class="faq-answer px-6 pb-6 pt-2 text-brand-charcoal leading-[1.6]"
+              >
+                唔使。我哋按月合作，靠成績同信任決定合作值唔值得繼續。主動權永遠喺老闆你手上面。
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FINAL CTA SECTION -->
+      <section
+        id="contact"
+        class="py-20 md:py-32 bg-brand-pink px-6 text-center border-b-2 border-brand-black"
+      >
+        <div class="max-w-[800px] mx-auto reveal">
+          <h2
+            class="text-[32px] md:text-[48px] font-extrabold text-brand-white mb-6 leading-[1.2]"
+          >
+            唔想再靠估，<br />Send 你個 Website / Page 過嚟
+          </h2>
+
+          <div
+            class="bg-brand-white/10 backdrop-blur-sm border-2 border-brand-white p-8 rounded-2xl mb-10 text-left max-w-[600px] mx-auto"
+          >
+            <p class="text-xl font-bold text-brand-white mb-4 text-center">
+              我哋會先幫你睇一睇：
+            </p>
+            <ul class="space-y-4 text-brand-white text-lg font-medium">
+              <li class="flex items-center gap-3 justify-center">
+                <i class="fas fa-search"></i> 你現階段適唔適合落廣告
+              </li>
+              <li class="flex items-center gap-3 justify-center">
+                <i class="fas fa-filter"></i> Website / Page 有冇明顯轉化漏洞
+              </li>
+              <li class="flex items-center gap-3 justify-center">
+                <i class="fas fa-route"></i> 下一步應該由邊度開始先最穩陣
+              </li>
+            </ul>
+          </div>
+
+          <a
+            href="https://wa.me/85200000000"
+            target="_blank"
+            class="inline-flex items-center gap-3 bg-brand-yellow text-brand-black px-10 py-5 rounded-full border-2 border-brand-black shadow-solid hover:shadow-solid-hover hover:translate-y-[2px] hover:translate-x-[2px] font-heading font-extrabold text-xl transition-all group"
+          >
+            <i class="fab fa-whatsapp text-2xl"></i> 免費獲取 Meta 廣告診斷
+          </a>
+          <p class="text-brand-white/80 mt-6 font-medium">
+            點擊後將跳轉至 WhatsApp 對話
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-charcoal text-brand-white py-12 px-6">
+      <div
+        class="max-w-[1200px] mx-auto grid md:grid-cols-2 gap-8 items-center border-b border-brand-white/20 pb-8 mb-8"
+      >
+        <div>
+          <div class="font-heading font-extrabold text-2xl tracking-tight mb-2">
+            2x<span class="text-brand-pink">Win</span>
+          </div>
+          <p class="text-brand-gray300 max-w-[300px]">
+            幫中小企擺脫黑箱 Agency，用透明 Meta 廣告穩陣放大生意。
+          </p>
+        </div>
+        <div class="flex gap-6 md:justify-end">
+          <a
+            href="#"
+            class="text-brand-gray300 hover:text-brand-pink transition-colors text-2xl"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+          <a
+            href="#"
+            class="text-brand-gray300 hover:text-brand-pink transition-colors text-2xl"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a
+            href="#"
+            class="text-brand-gray300 hover:text-brand-pink transition-colors text-2xl"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+      <div
+        class="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between text-sm text-brand-gray300"
+      >
+        <p>&copy; 2026 2xWin Agency. All rights reserved.</p>
+        <div class="flex gap-4 mt-4 md:mt-0">
+          <a href="#" class="hover:text-brand-white transition-colors"
+            >私隱政策</a
+          >
+          <a href="#" class="hover:text-brand-white transition-colors"
+            >服務條款</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Button -->
+    <a
+      href="https://wa.me/85200000000"
+      target="_blank"
+      id="sticky-wa"
+      class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-lg hover:scale-110 transition-transform animate-float-slow border-2 border-white"
+    >
+      <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts: jQuery for micro-interactions -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        // Mobile Menu Toggle
+        $("#mobile-menu-btn").click(function () {
+          $("#mobile-menu").slideToggle(200);
+          $(this).find("i").toggleClass("fa-bars fa-times");
+        });
+
+        // Close mobile menu on link click
+        $(".mobile-link").click(function () {
+          $("#mobile-menu").slideUp(200);
+          $("#mobile-menu-btn")
+            .find("i")
+            .removeClass("fa-times")
+            .addClass("fa-bars");
+        });
+
+        // Smooth Scrolling for anchor links
+        $('a[href^="#"]').on("click", function (event) {
+          var target = $(this.getAttribute("href"));
+          if (target.length) {
+            event.preventDefault();
+            $("html, body")
+              .stop()
+              .animate(
+                {
+                  scrollTop: target.offset().top - 80, // offset for fixed header
+                },
+                800,
+              );
+          }
+        });
+
+        // FAQ Accordion
+        $(".faq-toggle").click(function () {
+          var parent = $(this).parent(".faq-item");
+          var answer = $(this).siblings(".faq-answer");
+          var icon = $(this).find("i");
+
+          // Close other open FAQs
+          $(".faq-answer").not(answer).slideUp(300);
+          $(".faq-toggle i")
+            .not(icon)
+            .removeClass("rotate-45 text-brand-black")
+            .addClass("text-brand-pink");
+          $(".faq-item").not(parent).removeClass("border-brand-pink");
+
+          // Toggle current FAQ
+          answer.slideToggle(300);
+          icon.toggleClass("rotate-45 text-brand-pink text-brand-black");
+          parent.toggleClass("border-brand-pink");
+        });
+
+        // Scroll Reveal Animation
+        function checkReveal() {
+          var windowHeight = $(window).height();
+          var scrollTop = $(window).scrollTop();
+
+          $(".reveal").each(function () {
+            var elementTop = $(this).offset().top;
+            if (elementTop < scrollTop + windowHeight - 100) {
+              $(this).addClass("active");
+            }
+          });
+        }
+
+        // Run on load and scroll
+        checkReveal();
+        $(window).scroll(function () {
+          checkReveal();
+
+          // Hide sticky WA if near footer to prevent overlap
+          if (
+            $(window).scrollTop() + $(window).height() >
+            $(document).height() - 150
+          ) {
+            $("#sticky-wa").css("opacity", "0").css("pointer-events", "none");
+          } else {
+            $("#sticky-wa").css("opacity", "1").css("pointer-events", "auto");
+          }
+        });
+
+        // --- Case Study Auto-Slider Logic ---
+        let currentSlide = 0;
+        const $slider = $("#case-slider");
+        const $slides = $(".slide-item");
+        const slideCount = $slides.length;
+        let slideInterval;
+
+        function updateDots(index) {
+          $(".slider-dot")
+            .removeClass("bg-brand-black w-8")
+            .addClass("bg-brand-gray300 w-3");
+          $(".slider-dot")
+            .eq(index)
+            .removeClass("bg-brand-gray300 w-3")
+            .addClass("bg-brand-black w-8");
+        }
+
+        function goToSlide(index) {
+          currentSlide = index;
+          const slideWidth = $slider.width();
+          $slider.animate({ scrollLeft: slideWidth * currentSlide }, 500);
+          updateDots(currentSlide);
+        }
+
+        function nextSlide() {
+          currentSlide = (currentSlide + 1) % slideCount;
+          goToSlide(currentSlide);
+        }
+
+        function prevSlide() {
+          currentSlide = (currentSlide - 1 + slideCount) % slideCount;
+          goToSlide(currentSlide);
+        }
+
+        function startSlider() {
+          slideInterval = setInterval(nextSlide, 5000); // Change slide every 5 seconds
+        }
+
+        function stopSlider() {
+          clearInterval(slideInterval);
+        }
+
+        // Dot navigation click
+        $(".slider-dot").click(function () {
+          stopSlider();
+          goToSlide($(this).index());
+          startSlider();
+        });
+
+        // Arrow navigation click
+        $(".slider-next").click(function () {
+          stopSlider();
+          nextSlide();
+          startSlider();
+        });
+
+        $(".slider-prev").click(function () {
+          stopSlider();
+          prevSlide();
+          startSlider();
+        });
+
+        // Pause slider on hover over the entire container (including arrows)
+        $(".slider-prev, .slider-next, #case-slider")
+          .mouseenter(stopSlider)
+          .mouseleave(startSlider);
+
+        // Handle window resize to keep current slide aligned
+        $(window).resize(function () {
+          const slideWidth = $slider.width();
+          $slider.scrollLeft(slideWidth * currentSlide);
+        });
+
+        // Init Slider
+        updateDots(0);
+        startSlider();
+      });
+    </script>
+  </body>
+</html>
