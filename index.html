@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="zh-HK" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
@@ -70,55 +70,7 @@
       };
     </script>
 
-    <style>
-      /* Custom Styles for Base Typography & Micro-interactions */
-      body {
-        font-family: "Inter", sans-serif;
-        background-color: #fcfcf8;
-        color: #1f1f1b;
-        overflow-x: hidden;
-      }
-      h1,
-      h2,
-      h3,
-      h4,
-      .font-heading {
-        font-family: "Plus Jakarta Sans", sans-serif;
-      }
-
-      /* Speech Bubble Motif Utility */
-      .speech-bubble {
-        border-radius: 24px 24px 24px 4px;
-      }
-      .speech-bubble-alt {
-        border-radius: 24px 24px 4px 24px;
-      }
-
-      /* Reveal Animation Class */
-      .reveal {
-        opacity: 0;
-        transform: translateY(30px);
-        transition: all 0.6s ease-out;
-      }
-      .reveal.active {
-        opacity: 1;
-        transform: translateY(0);
-      }
-
-      /* FAQ Accordion Transitions */
-      .faq-answer {
-        display: none;
-      }
-
-      /* Hide Scrollbar for Slider */
-      .hide-scrollbar::-webkit-scrollbar {
-        display: none;
-      }
-      .hide-scrollbar {
-        -ms-overflow-style: none;
-        scrollbar-width: none;
-      }
-    </style>
+    <link rel="stylesheet" href="./style.css" />
 
     <!-- JSON-LD Schema (Organization & FAQ for AEO/SEO) -->
     <script type="application/ld+json">
@@ -938,150 +890,218 @@
           </div>
 
           <!-- Masonry Grid (CSS Columns) -->
-          <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
-            <!-- Screenshot Card 1 -->
-            <div
-              class="break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
-            >
+          <div
+            class="testimonials-masonry columns-1 sm:columns-2 lg:columns-3 gap-10"
+          >
+            <div class="testimonials-col testimonials-col-left">
+              <!-- Screenshot Card 1 -->
               <div
-                class="w-full min-h-[220px] bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
+                class="testimonial-shot-card testimonial-card-1 break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
+                role="button"
+                tabindex="0"
+                aria-label="Open testimonial screenshot 1"
               >
-                <span
-                  class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
+                <div
+                  class="testimonial-shot-frame w-full min-h-[220px] bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
                 >
-                  <i class="fas fa-image text-3xl"></i>
-                  預留截圖位置
-                </span>
-                <!-- Replace src="" with your image path -->
-                <img
-                  src=""
-                  alt="Client review screenshot 1"
-                  class="w-full h-auto relative z-10"
-                />
+                  <span
+                    class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
+                  >
+                    <i class="fas fa-image text-3xl"></i>
+                    預留截圖位置
+                  </span>
+                  <!-- Replace src="" with your image path -->
+                  <img
+                    src="public/img/testimonial_1.png"
+                    alt="Client review screenshot 1"
+                    class="testimonial-shot-image w-full h-auto relative z-10"
+                  />
+                </div>
+              </div>
+
+              <!-- Screenshot Card 2 (Taller pseudo height) -->
+              <div
+                class="testimonial-shot-card testimonial-card-2 break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
+                role="button"
+                tabindex="0"
+                aria-label="Open testimonial screenshot 2"
+              >
+                <div
+                  class="testimonial-shot-frame w-full bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
+                >
+                  <span
+                    class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
+                  >
+                    <i class="fas fa-image text-3xl"></i>
+                    預留截圖位置
+                  </span>
+                  <!-- Replace src="" with your image path -->
+                  <img
+                    src="public/img/testimonial_2.png"
+                    alt="Client review screenshot 2"
+                    class="testimonial-shot-image w-full h-auto relative z-10"
+                  />
+                </div>
+              </div>
+
+              <!-- Screenshot Card 3 -->
+              <div
+                class="testimonial-shot-card testimonial-card-3 break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
+                role="button"
+                tabindex="0"
+                aria-label="Open testimonial screenshot 3"
+              >
+                <div
+                  class="testimonial-shot-frame w-full bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
+                >
+                  <span
+                    class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
+                  >
+                    <i class="fas fa-image text-3xl"></i>
+                    預留截圖位置
+                  </span>
+                  <!-- Replace src="" with your image path -->
+                  <img
+                    src="public/img/testimonial_3.png"
+                    alt="Client review screenshot 3"
+                    class="testimonial-shot-image w-full h-auto relative z-10"
+                  />
+                </div>
               </div>
             </div>
 
-            <!-- Screenshot Card 2 (Taller pseudo height) -->
-            <div
-              class="break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
-            >
+            <div class="testimonials-col testimonials-col-middle">
+              <!-- Screenshot Card 5 -->
               <div
-                class="w-full min-h-[320px] bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
+                class="testimonial-shot-card testimonial-card-5 break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
+                role="button"
+                tabindex="0"
+                aria-label="Open testimonial screenshot 5"
               >
-                <span
-                  class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
+                <div
+                  class="testimonial-shot-frame w-full bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
                 >
-                  <i class="fas fa-image text-3xl"></i>
-                  預留截圖位置
-                </span>
-                <!-- Replace src="" with your image path -->
-                <img
-                  src=""
-                  alt="Client review screenshot 2"
-                  class="w-full h-auto relative z-10"
-                />
+                  <span
+                    class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
+                  >
+                    <i class="fas fa-image text-3xl"></i>
+                    預留截圖位置
+                  </span>
+                  <!-- Replace src="" with your image path -->
+                  <img
+                    src="public/img/testimonial_5.png"
+                    alt="Client review screenshot 5"
+                    class="testimonial-shot-image w-full h-auto relative z-10"
+                  />
+                </div>
               </div>
             </div>
 
-            <!-- Screenshot Card 3 -->
-            <div
-              class="break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
-            >
+            <div class="testimonials-col testimonials-col-right">
+              <!-- Screenshot Card 6 -->
               <div
-                class="w-full min-h-[260px] bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
+                class="testimonial-shot-card testimonial-card-6 break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
+                role="button"
+                tabindex="0"
+                aria-label="Open testimonial screenshot 6"
               >
-                <span
-                  class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
+                <div
+                  class="testimonial-shot-frame w-full bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
                 >
-                  <i class="fas fa-image text-3xl"></i>
-                  預留截圖位置
-                </span>
-                <!-- Replace src="" with your image path -->
-                <img
-                  src=""
-                  alt="Client review screenshot 3"
-                  class="w-full h-auto relative z-10"
-                />
+                  <span
+                    class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
+                  >
+                    <i class="fas fa-image text-3xl"></i>
+                    預留截圖位置
+                  </span>
+                  <!-- Replace src="" with your image path -->
+                  <img
+                    src="public/img/testimonial_6.png"
+                    alt="Client review screenshot 6"
+                    class="testimonial-shot-image w-full h-auto relative z-10"
+                  />
+                </div>
+              </div>
+
+              <!-- Screenshot Card 7 -->
+              <div
+                class="testimonial-shot-card testimonial-card-7 break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
+                role="button"
+                tabindex="0"
+                aria-label="Open testimonial screenshot 7"
+              >
+                <div
+                  class="testimonial-shot-frame w-full bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
+                >
+                  <span
+                    class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
+                  >
+                    <i class="fas fa-image text-3xl"></i>
+                    預留截圖位置
+                  </span>
+                  <!-- Replace src="" with your image path -->
+                  <img
+                    src="public/img/testimonial_7.png"
+                    alt="Client review screenshot 7"
+                    class="testimonial-shot-image w-full h-auto relative z-10"
+                  />
+                </div>
+              </div>
+
+              <!-- Screenshot Card 4 -->
+              <div
+                class="testimonial-shot-card testimonial-card-4 break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
+                role="button"
+                tabindex="0"
+                aria-label="Open testimonial screenshot 4"
+              >
+                <div
+                  class="testimonial-shot-frame w-full bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
+                >
+                  <span
+                    class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
+                  >
+                    <i class="fas fa-image text-3xl"></i>
+                    預留截圖位置
+                  </span>
+                  <!-- Replace src="" with your image path -->
+                  <img
+                    src="public/img/testimonial_4.png"
+                    alt="Client review screenshot 4"
+                    class="testimonial-shot-image w-full h-auto relative z-10"
+                  />
+                </div>
               </div>
             </div>
-
-            <!-- Screenshot Card 4 -->
-            <div
-              class="break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
-            >
-              <div
-                class="w-full min-h-[380px] bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
-              >
-                <span
-                  class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
-                >
-                  <i class="fas fa-image text-3xl"></i>
-                  預留截圖位置
-                </span>
-                <!-- Replace src="" with your image path -->
-                <img
-                  src=""
-                  alt="Client review screenshot 4"
-                  class="w-full h-auto relative z-10"
-                />
-              </div>
-            </div>
-
-            <!-- Screenshot Card 5 -->
-            <div
-              class="break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
-            >
-              <div
-                class="w-full min-h-[240px] bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
-              >
-                <span
-                  class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
-                >
-                  <i class="fas fa-image text-3xl"></i>
-                  預留截圖位置
-                </span>
-                <!-- Replace src="" with your image path -->
-                <img
-                  src=""
-                  alt="Client review screenshot 5"
-                  class="w-full h-auto relative z-10"
-                />
-              </div>
-            </div>
-
-            <!-- Screenshot Card 6 -->
-            <div
-              class="break-inside-avoid bg-brand-white border-2 border-brand-black rounded-2xl p-3 shadow-solid hover:shadow-solid-hover hover:-translate-y-1 transition-all group"
-            >
-              <div
-                class="w-full min-h-[280px] bg-brand-gray100 rounded-xl border border-brand-gray300 flex items-center justify-center relative overflow-hidden"
-              >
-                <span
-                  class="absolute text-brand-charcoal/30 font-bold text-sm flex flex-col items-center gap-2 group-hover:opacity-0 transition-opacity"
-                >
-                  <i class="fas fa-image text-3xl"></i>
-                  預留截圖位置
-                </span>
-                <!-- Replace src="" with your image path -->
-                <img
-                  src=""
-                  alt="Client review screenshot 6"
-                  class="w-full h-auto relative z-10"
-                />
-              </div>
-            </div>
-          </div>
-
-          <div class="text-center mt-12">
-            <p
-              class="inline-block bg-brand-white px-4 py-2 border-2 border-brand-black rounded-lg text-brand-charcoal text-sm font-medium shadow-sm"
-            >
-              <i class="fas fa-lock text-brand-pink mr-2"></i>
-              基於保障客戶私隱，部分敏感商業數據已作模糊處理。
-            </p>
           </div>
         </div>
       </section>
+
+      <!-- Screenshot Lightbox -->
+      <div
+        id="testimonial-lightbox"
+        class="testimonial-lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-hidden="true"
+      >
+        <div class="testimonial-lightbox__frame">
+          <button
+            id="testimonial-lightbox-close"
+            type="button"
+            class="testimonial-lightbox__close"
+            aria-label="Close screenshot viewer"
+          >
+            <i class="fas fa-times"></i>
+          </button>
+          <img
+            id="testimonial-lightbox-image"
+            src=""
+            alt="client review screenshot 7"
+            class="testimonial-lightbox__image"
+          />
+        </div>
+      </div>
 
       <!-- FAQ SECTION -->
       <section
@@ -1276,165 +1296,6 @@
 
     <!-- Scripts: jQuery for micro-interactions -->
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <script>
-      $(document).ready(function () {
-        // Mobile Menu Toggle
-        $("#mobile-menu-btn").click(function () {
-          $("#mobile-menu").slideToggle(200);
-          $(this).find("i").toggleClass("fa-bars fa-times");
-        });
-
-        // Close mobile menu on link click
-        $(".mobile-link").click(function () {
-          $("#mobile-menu").slideUp(200);
-          $("#mobile-menu-btn")
-            .find("i")
-            .removeClass("fa-times")
-            .addClass("fa-bars");
-        });
-
-        // Smooth Scrolling for anchor links
-        $('a[href^="#"]').on("click", function (event) {
-          var target = $(this.getAttribute("href"));
-          if (target.length) {
-            event.preventDefault();
-            $("html, body")
-              .stop()
-              .animate(
-                {
-                  scrollTop: target.offset().top - 80, // offset for fixed header
-                },
-                800,
-              );
-          }
-        });
-
-        // FAQ Accordion
-        $(".faq-toggle").click(function () {
-          var parent = $(this).parent(".faq-item");
-          var answer = $(this).siblings(".faq-answer");
-          var icon = $(this).find("i");
-
-          // Close other open FAQs
-          $(".faq-answer").not(answer).slideUp(300);
-          $(".faq-toggle i")
-            .not(icon)
-            .removeClass("rotate-45 text-brand-black")
-            .addClass("text-brand-pink");
-          $(".faq-item").not(parent).removeClass("border-brand-pink");
-
-          // Toggle current FAQ
-          answer.slideToggle(300);
-          icon.toggleClass("rotate-45 text-brand-pink text-brand-black");
-          parent.toggleClass("border-brand-pink");
-        });
-
-        // Scroll Reveal Animation
-        function checkReveal() {
-          var windowHeight = $(window).height();
-          var scrollTop = $(window).scrollTop();
-
-          $(".reveal").each(function () {
-            var elementTop = $(this).offset().top;
-            if (elementTop < scrollTop + windowHeight - 100) {
-              $(this).addClass("active");
-            }
-          });
-        }
-
-        // Run on load and scroll
-        checkReveal();
-        $(window).scroll(function () {
-          checkReveal();
-
-          // Hide sticky WA if near footer to prevent overlap
-          if (
-            $(window).scrollTop() + $(window).height() >
-            $(document).height() - 150
-          ) {
-            $("#sticky-wa").css("opacity", "0").css("pointer-events", "none");
-          } else {
-            $("#sticky-wa").css("opacity", "1").css("pointer-events", "auto");
-          }
-        });
-
-        // --- Case Study Auto-Slider Logic ---
-        let currentSlide = 0;
-        const $slider = $("#case-slider");
-        const $slides = $(".slide-item");
-        const slideCount = $slides.length;
-        let slideInterval;
-
-        function updateDots(index) {
-          $(".slider-dot")
-            .removeClass("bg-brand-black w-8")
-            .addClass("bg-brand-gray300 w-3");
-          $(".slider-dot")
-            .eq(index)
-            .removeClass("bg-brand-gray300 w-3")
-            .addClass("bg-brand-black w-8");
-        }
-
-        function goToSlide(index) {
-          currentSlide = index;
-          const slideWidth = $slider.width();
-          $slider.animate({ scrollLeft: slideWidth * currentSlide }, 500);
-          updateDots(currentSlide);
-        }
-
-        function nextSlide() {
-          currentSlide = (currentSlide + 1) % slideCount;
-          goToSlide(currentSlide);
-        }
-
-        function prevSlide() {
-          currentSlide = (currentSlide - 1 + slideCount) % slideCount;
-          goToSlide(currentSlide);
-        }
-
-        function startSlider() {
-          slideInterval = setInterval(nextSlide, 5000); // Change slide every 5 seconds
-        }
-
-        function stopSlider() {
-          clearInterval(slideInterval);
-        }
-
-        // Dot navigation click
-        $(".slider-dot").click(function () {
-          stopSlider();
-          goToSlide($(this).index());
-          startSlider();
-        });
-
-        // Arrow navigation click
-        $(".slider-next").click(function () {
-          stopSlider();
-          nextSlide();
-          startSlider();
-        });
-
-        $(".slider-prev").click(function () {
-          stopSlider();
-          prevSlide();
-          startSlider();
-        });
-
-        // Pause slider on hover over the entire container (including arrows)
-        $(".slider-prev, .slider-next, #case-slider")
-          .mouseenter(stopSlider)
-          .mouseleave(startSlider);
-
-        // Handle window resize to keep current slide aligned
-        $(window).resize(function () {
-          const slideWidth = $slider.width();
-          $slider.scrollLeft(slideWidth * currentSlide);
-        });
-
-        // Init Slider
-        updateDots(0);
-        startSlider();
-      });
-    </script>
+    <script src="./script.js"></script>
   </body>
 </html>
